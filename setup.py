@@ -1,6 +1,6 @@
 from setuptools import setup, find_packages
 
-version = '1.0.0-n4e'
+version = '1.0.1-n4e'
 
 setup(
     name='ckanext-scheming',
