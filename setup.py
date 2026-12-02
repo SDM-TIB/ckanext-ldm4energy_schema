@@ -1,6 +1,6 @@
 from setuptools import setup, find_packages
 
-version = '2.1.1-n4e'
+version = '2.2.0-n4e'
 
 setup(
     name='ckanext-ldm_schema',

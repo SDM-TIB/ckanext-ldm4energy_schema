@@ -204,6 +204,54 @@ dataset_fields:
 
 resource_fields:
 
+- field_name: anonymization_status
+  label: Anonymization
+  form_snippet: null
+  validators: ignore_missing anonymization_reject_required scheming_choices
+  choices:
+  - value: anonymized
+    label: Anonymized with SAFE
+  - value: not_required
+    label: No anonymization required
+
+- field_name: anonymization_method
+  label: Anonymization method
+  form_snippet: null
+  validators: ignore_missing unicode_safe
+
+- field_name: anonymization_date
+  label: Anonymized on (UTC)
+  form_snippet: null
+  validators: ignore_missing unicode_safe
+
+- field_name: anonymization_quality_score
+  label: Anonymization quality score (0-1)
+  form_snippet: null
+  validators: ignore_missing unicode_safe
+
+- field_name: anonymization_pii_scan
+  label: PII scan result
+  form_snippet: null
+  validators: ignore_missing unicode_safe
+
+- field_name: anonymization_pii_flagged_columns
+  label: Anonymized columns
+  form_snippet: null
+  display_snippet: anonymization_columns.html
+  validators: ignore_missing unicode_safe
+
+- field_name: anonymization_columns_copied_unchanged
+  label: Columns copied unchanged (exempt)
+  form_snippet: null
+  display_snippet: anonymization_columns.html
+  validators: ignore_missing unicode_safe
+
+- field_name: anonymization_report
+  label: Anonymization report (JSON)
+  form_snippet: null
+  display_snippet: null  # machine-readable copy of all of the above; not shown in the resource table
+  validators: ignore_missing anonymization_valid_report
+
 - field_name: url
   label: URL
   preset: resource_url_upload
